@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantimus Chat</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #e8f5e9; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        #chat-container { width: 400px; height: 600px; background: white; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); display: flex; flex-direction: column; overflow: hidden; }
+        #header { background: #2e7d32; color: white; padding: 20px; text-align: center; font-weight: bold; }
+        #messages { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+        .message { padding: 10px 15px; border-radius: 18px; max-width: 80%; line-height: 1.4; }
+        .user { background: #f1f1f1; align-self: flex-end; color: #333; }
+        .bot { background: #c8e6c9; align-self: flex-start; color: #1b5e20; }
+        #input-area { display: flex; padding: 15px; border-top: 1px solid #eee; }
+        input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 20px; outline: none; }
+        button { background: #2e7d32; color: white; border: none; padding: 10px 20px; margin-left: 10px; border-radius: 20px; cursor: pointer; }
+        button:hover { background: #1b5e20; }
+    </style>
+</head>
+<body>
+
+<div id="chat-container">
+    <div id="header">🌿 Plantimus: Your Office Buddy</div>
+    <div id="messages">
+        <div class="message bot">*Rustles leaves* Hello! I'm feeling quite photosynthesized today. How are you?</div>
+    </div>
+    <div id="input-area">
+        <input type="text" id="user-input" placeholder="Say something to the plant...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
