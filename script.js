@@ -1,6 +1,6 @@
 // REPLACE THIS WITH YOUR ACTUAL KEY
 const API_KEY = "AIzaSyD3DCtk-0Qf3wmM03rRTDkifmdkZnM7tF8"; 
-const MODEL = "gemini-1.5-flash";
+const MODEL = "gemini-2.5-flash";
 
 async function sendMessage() {
     const inputField = document.getElementById('user-input');
